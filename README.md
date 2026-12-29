@@ -5,7 +5,7 @@
 | 名称 | 官网 | 描述 | 支持模型 |
 |------|------|------|----------|
 | Momoapi | [官网](https://sub.momoapi.top/register?aff=6CGEMF8MYUVC) | MomoAPI 是一个面向国内开发者的 AI 模型 API 聚合网关，用一个密钥即可直连调用 Claude、GPT、Gemini 等主流模型，按量计费、无需分别申请各家账号。| Claude、GPT、Gemini等等
-| Claude-API | [官网](https://claude-api.org/register?aff=CYHY6EV8RCYM) | 聚合 Claude / GPT / Gemini 三家模型，Anthropic 原生协议 + OpenAI 兼容协议双端点。国内直连，Claude Code / Cursor / Codex CLI 等工具改一行环境变量即可接入。注册送 $10 体验金。 | Claude, GPT, Gemini |
+| Claude-API | [官网](https://claude-api.or/register?aff=CYHY6EV8RCYM) | 聚合 Claude / GPT / Gemini 三家模型，Anthropic 原生协议 + OpenAI 兼容协议双端点。国内直连，Claude Code / Cursor / Codex CLI 等工具改一行环境变量即可接入。注册送 $10 体验金。 | Claude, GPT, Gemini |
 | Relay AI | [官网](https://relayai.asia/register?aff=8B4B4UDGE943) | ChatGPT / Codex API 网关，上游 ChatGPT Pro 账号全部自持。国内直连，支付宝充值，余额永不过期，请求响应不做持久化记录。注册送 $10。 | GPT, Codex |
 | 公益中转站 | [官网](https://api.baobu.xyz/register?aff=D7AYJ8NYGK2Y) | 个人自用中转站开放共享，Claude Pro 反代 API，注册送额度。适合应急使用。 | Claude, GPT |
 | 合租巴士 | [官网](https://hezu.ink/sign-up?aff=QWr8) | 专为 Claude Code / Cursor / Codex 设计的 API 聚合平台，支持多模型统一调用，OpenAI 兼容接口。评论送 $5 测试额度。 | Claude, GPT, Gemini, DeepSeek |
@@ -34,7 +34,7 @@
 | API2D | [官网](https://api2d.com/r/245051) | 运营时间较长的国内中转站，用户基数大，支持OpenAI全模型。价格中等，稳定性良好。有专属客服。 | GPT-4o, GPT-4o-mini, Claude-3.5-Sonnet, Claude-3-Haiku +2 |
 | APIyi | [官网](https://api.apiyi.com/register/?aff_code=04v6) | 小众中转站，价格中等偏上。用户反馈较少，稳定性数据不足。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
 | Fireworks AI | [官网](https://fireworks.ai) | 专注于开源大模型的推理平台，拥有极长的上下文窗口支持（100K+）。模型库丰富，Llama和DeepSeek系列极具价格优势。 | Llama-3.1-70B, Mixtral-8x22B, DeepSeek-V2.5, Qwen-2.5-72B |
-| PiCode AI | [官网](https://picode.ai) | 统一 API 调用 Claude、GPT、Gemini，支持 Claude ode / Codex，端点 https://api.picode.ai/v1，按量付费，支持微信支付/支付宝；教程见 https://news.picode.ai 。 | Claude, GPT, Gemini |
+| PiCode AI | [官网](https://picode.ai) | 统一 API 调用 Claude、GPT、Gemini，支持 Claude Code / Codex，端点 https://api.picode.ai/v1，按量付费，支持微信支付/支付宝；教程见 https://news.picode.ai 。 | Claude, GPT, Gemini |
 | Groq | [官网](https://groq.com/) | 全球知名AI推理平台，以极低延迟著称。Llama 3.1 70B 价格极具竞争力，适合对延迟敏感的场景。 | Llama-3.1-70B, Llama-3.1-8B, Mixtral-8x7B, Gemma-2-9B |
 | N1N.ai | [官网](https://api.n1n.ai/register?aff=V0qn) | 价格有竞争力，特别是 Claude 3.5 价格较低。稳定性数据中等，速度一般。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
 | OpenI大模型中转站 | [官网](https://ai123.one/register?aff=sjmf) | 价格偏高，稳定性差。近期有用户反馈充值不到账，谨慎选择。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
