@@ -4,6 +4,7 @@
 
 | 名称 | 官网 | 描述 | 支持模型 |
 |------|------|------|----------|
+
 | Momoapi | [官网](https://sub.momoapi.top/register?aff=6CGEMF8MYUVC) | MomoAPI 是一个面向国内开发者的 AI 模型 API 聚合网关，用一个密钥即可直连调用 Claude、GPT、Gemini 等主流模型，按量计费、无需分别申请各家账号。| Claude、GPT、Gemini等等
 | Claude-API | [官网](https://claude-api.org/register?aff=CYHY6EV8RCYM) | 聚合 Claude / GPT / Gemini 三家模型，Anthropic 原生协议 + OpenAI 兼容协议双端点。国内直连，Claude Code / Cursor / Codex CLI 等工具改一行环境变量即可接入。注册送 $10 体验金。 | Claude, GPT, Gemini |
 | Relay AI | [官网](https://relayai.asia/register?aff=8B4B4UDGE943) | ChatGPT / Codex API 网关，上游 ChatGPT Pro 账号全部自持。国内直连，支付宝充值，余额永不过期，请求响应不做持久化记录。注册送 $10。 | GPT, Codex |
@@ -29,7 +30,9 @@
 | GPTGod | [官网](https://gptgod.cloud) | 价格异常低廉，低于市场正常水平，建议小额测试。价格极低，¥0.6/元。但口碑不稳，曾有用户投诉质量问题。 | GPT-4o, Claude-3.5-Sonnet |
 | KFCV50 API | [官网](https://kfcv50.link/register/?aff_code=umT6) | 价格异常低廉，接近成本线，存在较大不确定性。价格极低，¥0.2/元。价格低到异常，风险较高。 | GPT-4o, Claude-3.5-Sonnet |
 | Nio API | [官网](https://newapi.gs/register?aff=5CCR) | ¥1/元，支持GPT/Claude/Gemini及其他模型。规模中等，用户反馈尚可。 | GPT-4o, Claude-3.5-Sonnet, Gemini |
-| 4SAPI | [官网](https://4sapi.com) | 价格竞争力中等，DeepSeek V3 定价合理。稳定性数据一般，速度尚可。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
+ 
+ |PiCode AI | [官网](https://picode.ai) | 统一 API 接入 Claude、GPT、Gemini，连接 Claude Code、Codex 等 AI 编程工具，集中管理 API Key、用量与成本，按实际用量付费（支持|信/支付宝）。 | Claude, GPT, Gemini, DeepSeek, Grok, Kimi |
+ | 4SAPI | [官网](https://4sapi.com) | 价格竞争力中等，DeepSeek V3 定价合理。稳定性数据一般，速度尚可。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
 | AIHubMix | [官网](https://aihubmix.com/?aff=KIZW) | DeepSeek 和 Qwen 系列价格很有竞争力，稳定性良好，国产模型支持全面。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3, Qwen-Max |
 | API2D | [官网](https://api2d.com/r/245051) | 运营时间较长的国内中转站，用户基数大，支持OpenAI全模型。价格中等，稳定性良好。有专属客服。 | GPT-4o, GPT-4o-mini, Claude-3.5-Sonnet, Claude-3-Haiku +2 |
 | APIyi | [官网](https://api.apiyi.com/register/?aff_code=04v6) | 小众中转站，价格中等偏上。用户反馈较少，稳定性数据不足。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
